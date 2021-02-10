@@ -1,7 +1,9 @@
 # How do we work on this project (WIP)
-Remember - to read code is harder than to write it, care about the reader:
+**Remember - to read code is harder than to write it, care about the reader:**
 - Comment things, write WHY this work as it is.
 - Its better to copy-paste sometimes than to create complex abstractions.
+
+This styleguides rely on AirBnB ESLint rules and extend them.
 
 
 ## Code itself
