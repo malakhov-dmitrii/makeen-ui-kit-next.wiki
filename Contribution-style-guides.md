@@ -39,4 +39,4 @@ This allow to quickly find Makeen UI-Kit version of something and refer to the d
 
 ### General
 Components should have following structure:
-![Components files/folders structure](https://cln.sh/Q1JOeT)
+![Components files/folders structure](https://i.ibb.co/c82Y61R/Clean-Shot-13-23-15-03.jpg)
