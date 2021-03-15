@@ -39,13 +39,4 @@ This allow to quickly find Makeen UI-Kit version of something and refer to the d
 
 ### General
 Components should have following structure:
-
-|- ./ComponentName
-
- | - ComponentName.tsx
-
- | - index.ts
-
- | - ComponentName.interface.ts _(optional)_
-
- | - ComponentName.styles.tsx _(optional)_
+![Components files/folders structure](https://cln.sh/Q1JOeT)
