@@ -1,9 +1,9 @@
 # How do we work on this project (WIP)
 **Remember - to read code is harder than to write it, care about the reader:**
-- Comment things, write WHY this work as it is.
-- Its better to copy-paste sometimes than to create complex abstractions.
+- Comment things, write WHY this works as it is.
+- It's better to copy-paste sometimes than to create complex abstractions.
 
-This styleguides rely on AirBnB ESLint rules and extend them.
+These style guides rely on AirBnB ESLint rules and extend them.
 
 
 ## Code itself
@@ -34,9 +34,15 @@ Try to keep files small and responsible for certain parts of the theme, for exam
 You can refer to the default theme to see how the code is folded.
 
 ### For overrides
-Components structure should repeat structure from MaterialUI docs: DataDisplay, Navigation, Layout, Inputs, etc. And components inside them.
-This allow to quickly find Makeen UI-Kit version of something and refer to the docs.
+The components structure should repeat structure from MaterialUI docs: DataDisplay, Navigation, Layout, Inputs, etc. And components inside them.
+This allows to quickly find Makeen UI-Kit version of something and refer to the docs.
 
 ### General
-Components should have following structure:
+Components should have the following structure:
 ![Components files/folders structure](https://i.ibb.co/c82Y61R/Clean-Shot-13-23-15-03.jpg)
+
+* index.ts - just export default from the component file
+* Home.tsx - filename should be the same as parent folder name **and** default export variable name
+* components - _optional_ folder with sub-components of given component - they should follow the same principles as this one.
+* Home.model.ts - _optional_ file with data interfaces, DTOs, and necessary stuff
+* Home.styles.ts - _optional_ file with styled-components wrappers, withStyles definitions, etc.
